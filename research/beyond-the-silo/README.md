@@ -4,6 +4,13 @@ Veera Babu Tiragatla · Technical working paper · 10 April 2026 · Expanded Dec
 
 This directory preserves the December evaluation of the [August validation lab](https://github.com/VeeraBabuTiragatla/SAP-HANA-to-Microsoft-Fabric-Migration/tree/db5152b132e42bc5a02cf61d4924606ecef04517). The [April manuscript](https://github.com/VeeraBabuTiragatla/SAP-HANA-to-Microsoft-Fabric-Migration/blob/deaacbf7f436614c23d757466263ac535a1e6b01/README.md) and original diagram remain in the repository history. The experiment compares synthetic extracts locally. It measures neither live connectivity nor platform performance.
 
+## Approved December release
+
+- [Technical evidence and reproducibility report (Word)](Beyond_the_Silo_Evidence.docx)
+- [Download the self-contained replication package (ZIP)](Beyond_the_Silo_Replication.zip)
+
+Extract the ZIP into a new folder and run `python -B reproduce.py` there with Python 3.10+ and SQLite 3.39+. The archive includes the April source texts, August lab and recorded December results. Use the full Git clone procedure below as an alternative.
+
 ## Inspect the recorded evidence
 
 - [Case reports](results/cases.json) contain expected validator outcomes, observed diagnostics and SQL rows. The five SQL flags represent count, duplicate, null, daily aggregate and status distribution signals in that order.
