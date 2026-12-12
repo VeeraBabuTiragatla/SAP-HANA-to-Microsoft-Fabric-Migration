@@ -1,0 +1,1139 @@
+{
+  "B0": {
+    "expected_pass": true,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 6,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [],
+      "passed": true
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          6
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "D1": {
+    "expected_pass": false,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 7,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": [
+          "ORD-1003"
+        ]
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [],
+      "passed": false
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          7
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [
+        [
+          "ORD-1003",
+          2
+        ]
+      ],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [
+        [
+          "2026-03-03",
+          1,
+          2,
+          200,
+          400,
+          64.0,
+          128.0
+        ]
+      ],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          3
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      true,
+      true,
+      false,
+      true,
+      true
+    ]
+  },
+  "D2": {
+    "expected_pass": false,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 5,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [
+        "ORD-1003"
+      ],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [],
+      "passed": false
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          5
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [
+        [
+          "2026-03-03",
+          1,
+          null,
+          200,
+          null,
+          64.0,
+          null
+        ]
+      ],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      true,
+      false,
+      false,
+      true,
+      true
+    ]
+  },
+  "D3": {
+    "expected_pass": false,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 7,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [
+        "ORD-9001"
+      ],
+      "field_level_mismatches": [],
+      "passed": false
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          7
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [
+        [
+          "2026-03-03",
+          1,
+          2,
+          200,
+          400,
+          64.0,
+          128.0
+        ]
+      ],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          3
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      true,
+      false,
+      false,
+      true,
+      true
+    ]
+  },
+  "D4": {
+    "expected_pass": false,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 6,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": [
+          {
+            "row_number": 4,
+            "order_id": "ORD-1003",
+            "fields": [
+              "customer_id"
+            ]
+          }
+        ]
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [
+        {
+          "order_id": "ORD-1003",
+          "field": "customer_id",
+          "source_value": "CUST-203",
+          "target_value": ""
+        }
+      ],
+      "passed": false
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          6
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "D5": {
+    "expected_pass": false,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 6,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [
+        {
+          "order_id": "ORD-1003",
+          "field": "quantity",
+          "source_value": "200",
+          "target_value": "999"
+        }
+      ],
+      "passed": false
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          6
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [
+        [
+          "2026-03-03",
+          1,
+          1,
+          200,
+          999,
+          64.0,
+          319.68
+        ]
+      ],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      false,
+      false,
+      false,
+      true,
+      false
+    ]
+  },
+  "D6": {
+    "expected_pass": false,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 6,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [
+        {
+          "order_id": "ORD-1003",
+          "field": "unit_price",
+          "source_value": "0.32",
+          "target_value": "0.33"
+        }
+      ],
+      "passed": false
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          6
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [
+        [
+          "2026-03-03",
+          1,
+          1,
+          200,
+          200,
+          64.0,
+          66.0
+        ]
+      ],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      false,
+      false,
+      false,
+      true,
+      false
+    ]
+  },
+  "D7": {
+    "expected_pass": false,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 6,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [
+        {
+          "order_id": "ORD-1003",
+          "field": "status",
+          "source_value": "CONFIRMED",
+          "target_value": "SHIPPED"
+        }
+      ],
+      "passed": false
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          6
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          3
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      false,
+      false,
+      false,
+      false,
+      true
+    ]
+  },
+  "P1": {
+    "expected_pass": false,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 6,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [
+        {
+          "order_id": "ORD-1003",
+          "field": "unit_price",
+          "source_value": "0.32",
+          "target_value": "0.320"
+        }
+      ],
+      "passed": false
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          6
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "D8": {
+    "expected_pass": false,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 6,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [
+        {
+          "order_id": "ORD-1003",
+          "field": "status",
+          "source_value": "CONFIRMED",
+          "target_value": "SHIPPED"
+        },
+        {
+          "order_id": "ORD-1004",
+          "field": "status",
+          "source_value": "SHIPPED",
+          "target_value": "CONFIRMED"
+        }
+      ],
+      "passed": false
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          6
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "P2": {
+    "expected_pass": true,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 6,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [],
+      "passed": true
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          6
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "P3": {
+    "expected_pass": true,
+    "actual": {
+      "source_row_count": 6,
+      "target_row_count": 6,
+      "duplicate_business_keys": {
+        "source": [],
+        "target": []
+      },
+      "missing_required_fields": {
+        "source": [],
+        "target": []
+      },
+      "records_missing_from_target": [],
+      "unexpected_extra_target_records": [],
+      "field_level_mismatches": [],
+      "passed": true
+    },
+    "sql": {
+      "counts": [
+        [
+          "HANA_SOURCE",
+          6
+        ],
+        [
+          "FABRIC_TARGET",
+          6
+        ]
+      ],
+      "duplicates_source": [],
+      "duplicates_target": [],
+      "nulls_source": [],
+      "nulls_target": [],
+      "daily_differences": [],
+      "status_counts": [
+        [
+          "FABRIC_TARGET",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "CONFIRMED",
+          2
+        ],
+        [
+          "FABRIC_TARGET",
+          "PENDING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PENDING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "PROCESSING",
+          1
+        ],
+        [
+          "HANA_SOURCE",
+          "PROCESSING",
+          1
+        ],
+        [
+          "FABRIC_TARGET",
+          "SHIPPED",
+          2
+        ],
+        [
+          "HANA_SOURCE",
+          "SHIPPED",
+          2
+        ]
+      ]
+    },
+    "sql_flags": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  }
+}

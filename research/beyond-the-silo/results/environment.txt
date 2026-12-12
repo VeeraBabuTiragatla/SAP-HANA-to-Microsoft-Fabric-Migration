@@ -1,0 +1,1 @@
+CPython 3.12.16 Linux x86_64 SQLite 3.53.1
