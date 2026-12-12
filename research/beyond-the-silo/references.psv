@@ -1,0 +1,14 @@
+[1] Tiragatla, V. B. (2026, 10 April). Beyond the Silo: Rethinking Enterprise Data Architecture through SAP HANA and Microsoft Fabric. GitHub manuscript, commit deaacbf7.|https://github.com/VeeraBabuTiragatla/SAP-HANA-to-Microsoft-Fabric-Migration/blob/deaacbf7f436614c23d757466263ac535a1e6b01/README.md
+[2] Tiragatla, V. B. (2026, 13 August). SAP HANA to Microsoft Fabric Migration Validation Lab. Software, data and documentation, commit db5152b1.|https://github.com/VeeraBabuTiragatla/SAP-HANA-to-Microsoft-Fabric-Migration/tree/db5152b132e42bc5a02cf61d4924606ecef04517
+[3] Färber, F., Cha, S. K., Primsch, J., Bornhövd, C., Sigg, S., & Lehner, W. (2011). SAP HANA database – Data management for modern business applications. SIGMOD Record, 40(4), 45–51.|https://doi.org/10.1145/2094114.2094126
+[4] Lenzerini, M. (2002). Data integration: A theoretical perspective. Proceedings of the 21st ACM Symposium on Principles of Database Systems, 233–246.|https://doi.org/10.1145/543613.543644
+[5] Armbrust, M., Das, T., Sun, L., et al. (2020). Delta Lake: High-performance ACID table storage over cloud object stores. Proceedings of the VLDB Endowment, 13(12), 3411–3424.|https://doi.org/10.14778/3415478.3415560
+[6] Wang, R. Y., & Strong, D. M. (1996). Beyond accuracy: What data quality means to data consumers. Journal of Management Information Systems, 12(4), 5–33.|https://doi.org/10.1080/07421222.1996.11518099
+[7] Rahm, E., & Do, H. H. (2000). Data cleaning: Problems and current approaches. IEEE Data Engineering Bulletin, 23(4), 3–13.|https://dblp.org/rec/journals/debu/RahmD00.html
+[8] Mekterović, I., Brkić, L., & Baranović, M. (2011). A generic procedure for integration testing of ETL procedures. Automatika, 52(2), 169–178.|https://doi.org/10.1080/00051144.2011.11828415
+[9] Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. Journal of Management Information Systems, 24(3), 45–77.|https://doi.org/10.2753/MIS0742-1222240302
+[10] Microsoft. Connect to SAP HANA data sources by using DirectQuery in Power BI. Microsoft Learn.|https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-directquery-sap-hana
+[11] Microsoft. Connect, query, and export data with PolyBase. Microsoft Learn.|https://learn.microsoft.com/en-us/sql/relational-databases/polybase/data-virtualization-guide?view=sql-server-ver15
+[12] Microsoft. SAP HANA database connector overview. Microsoft Learn, Fabric Data Factory.|https://learn.microsoft.com/en-us/fabric/data-factory/connector-sap-hana-overview
+[13] Microsoft. Get started with mirroring in Fabric. Microsoft Learn.|https://learn.microsoft.com/en-us/fabric/mirroring/get-started-with-mirroring
+[14] Microsoft. Microsoft OneLake documentation. Microsoft Learn.|https://learn.microsoft.com/en-us/fabric/onelake/

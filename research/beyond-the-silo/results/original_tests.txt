@@ -1,0 +1,7 @@
+test_changed_target_value_fails_and_identifies_order (test_validate_migration.MigrationValidationTests.test_changed_target_value_fails_and_identifies_order) ... ok
+test_correct_migration_passes (test_validate_migration.MigrationValidationTests.test_correct_migration_passes) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
